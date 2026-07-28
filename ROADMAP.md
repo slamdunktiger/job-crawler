@@ -11,8 +11,9 @@ Future pathways, organized in horizons. The flex is the engineering standard, no
   its error, so drift (a company switching ATS) is caught instead of ignored.
 - **Config externalization.** Move `BOARDS` / `RELATED_BOARDS` / keyword lists into a
   `config.yaml` so non-Python users can edit targets without touching the script.
-- **CSM false-positive fix.** The `C_TIER` substring `account manager` currently excludes
-  "Customer Success Manager" — correct to word-boundary / allowlist so CSM survives.
+- **(Retired) CSM note.** Earlier belief that `C_TIER` substring `account manager` excluded
+  "Customer Success Manager" was WRONG — verified 2026-07-27: CSM simply matches no
+  HOT/WARM/ODD keyword, so it scores 0 like any non-target role. No code change needed.
 
 ## v2 — mid-term (coverage)
 
